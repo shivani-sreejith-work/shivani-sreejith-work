@@ -8,7 +8,9 @@
 
 <a href="https://github.com/shivani-sreejith-work/curavista"><img src="art/about.svg" width="498" alt="I build models that see the week ahead. Forecasting, machine learning and full web apps."></a>
 <a href="https://github.com/shivani-sreejith-work/curavista/tree/main/step1_collect_clean"><img src="art/data.svg" width="340" alt="17,270 weekly hospital reports from the CDC, cleaned and tested"></a>
+
 <a href="https://shivani-sreejith-work.github.io/curavista/"><img src="art/curavista.svg" width="842" alt="Curavista: see which weeks a hospital will be short of staff, and fix them before they come. Open the live demo."></a>
+
 <a href="https://github.com/shivani-sreejith-work/curavista/tree/main/step3_models/3a_forecast"><img src="art/race.svg" width="498" alt="Seven forecasts raced. LightGBM won with an average miss of 1.67 percentage points, against 1.95 for guessing that nothing changes."></a>
 <a href="https://github.com/shivani-sreejith-work/curavista/blob/main/step5_back_end/test_api.py"><img src="art/tests.svg" width="340" alt="55 tests. Some of them try to break in and read another hospital's rows. They can't."></a>
 
@@ -9140,6 +9142,6 @@ Press any tile to open the code where I used it.
 <a href="https://streamlit.io"><img src="art/next-streamlit.svg" width="164" alt="Streamlit"></a>
 <a href="https://www.r-project.org"><img src="art/next-r.svg" width="164" alt="R"></a>
 
-<sub>Everything here is drawn from real numbers in <a href="https://github.com/shivani-sreejith-work/curavista">Curavista</a>. The patients in it are made up. <a href="make">See how this page is made</a>.</sub>
+Everything here is drawn from real numbers in <a href="https://github.com/shivani-sreejith-work/curavista">Curavista</a>. The patients in it are made up. <a href="make">See how this page is made</a>.
 
 </div>

@@ -50,11 +50,11 @@ def product():
 
 def race():
     M = [("LightGBM", 1.67), ("With virus variants", 1.67), ("Chronos-2", 1.72), ("Exponential smoothing", 1.85), ("ARIMA", 1.87), ("Nothing changes", 1.95), ("Prophet", 2.53)]
-    css = "@keyframes grow{0%{transform:scaleX(0)}14%,100%{transform:scaleX(1)}}.g{transform-origin:186px 0;animation:grow 12s cubic-bezier(.2,.8,.2,1) infinite backwards}"
+    css = "@keyframes grow{0%{stroke-dashoffset:1}14%,100%{stroke-dashoffset:0}}.g{stroke-dasharray:1 2;animation:grow 12s cubic-bezier(.2,.8,.2,1) infinite backwards}"
     b = type_("Seven forecasts raced", 28, 52, 31, CREAM) + B(28, 78, "Average miss in percentage points. Shorter is better.", 15)
     for i, (m, v) in enumerate(M):
         y = 98 + i * 28; w = v / 2.53 * 236; win = i == 0
-        b += B(176, y + 15, m, 14.5, CREAM if win else MUTE, "end", "bold" if win else "text") + f'<rect class="g" style="animation-delay:{i*.12:.2f}s" x="186" y="{y}" width="{w:.0f}" height="20" rx="4" fill="{GOLD if win else "#8f3036"}"/>' + B(186 + w + 9, y + 15, f"{v:.2f}", 14.5, CREAM, "start", "bold")
+        b += B(176, y + 15, m, 14.5, CREAM if win else MUTE, "end", "bold" if win else "text") + f'<path class="g" pathLength="1" style="animation-delay:{i*.12:.2f}s" d="M186 {y+10}h{w:.0f}" fill="none" stroke="{GOLD if win else "#8f3036"}" stroke-width="20"/>' + B(186 + w + 9, y + 15, f"{v:.2f}", 14.5, CREAM, "start", "bold")
     card("race", 498, 310, "Seven forecasts raced. Average miss in percentage points: " + ", ".join(f"{m} {v}" for m, v in M), [(460, 20, 240, "#572b36", .95, 12), (40, 300, 260, RUBY, .75, 10)], b, css)
 
 def lock():

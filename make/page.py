@@ -26,7 +26,9 @@ stl = (ART / "winter.stl").read_text()
 
 {img("about", 498, "I build models that see the week ahead. Forecasting, machine learning and full web apps.", C)}
 {img("data", 340, "17,270 weekly hospital reports from the CDC, cleaned and tested", code("step1_collect_clean"))}
+
 {img("curavista", 842, "Curavista: see which weeks a hospital will be short of staff, and fix them before they come. Open the live demo.", DEMO)}
+
 {img("race", 498, "Seven forecasts raced. LightGBM won with an average miss of 1.67 percentage points, against 1.95 for guessing that nothing changes.", code(M + "/3a_forecast"))}
 {img("tests", 340, "55 tests. Some of them try to break in and read another hospital's rows. They can't.", code("step5_back_end/test_api.py"))}
 
@@ -88,7 +90,7 @@ Press any tile to open the code where I used it.
 
 {nxt}
 
-<sub>Everything here is drawn from real numbers in <a href="{C}">Curavista</a>. The patients in it are made up. <a href="make">See how this page is made</a>.</sub>
+Everything here is drawn from real numbers in <a href="{C}">Curavista</a>. The patients in it are made up. <a href="make">See how this page is made</a>.
 
 </div>
 ''')
