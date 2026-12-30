@@ -90,7 +90,7 @@ Press any tile to open the code where I used it.
 
 {nxt}
 
-Everything here is drawn from real numbers in <a href="{C}">Curavista</a>. The patients in it are made up. <a href="make">See how this page is made</a>.
+The banner, the game and the 3D model use real CDC numbers from <a href="{C}">Curavista</a>. <a href="make">How this page is made</a>
 
 </div>
 ''')

@@ -9142,6 +9142,6 @@ Press any tile to open the code where I used it.
 <a href="https://streamlit.io"><img src="art/next-streamlit.svg" width="164" alt="Streamlit"></a>
 <a href="https://www.r-project.org"><img src="art/next-r.svg" width="164" alt="R"></a>
 
-Everything here is drawn from real numbers in <a href="https://github.com/shivani-sreejith-work/curavista">Curavista</a>. The patients in it are made up. <a href="make">See how this page is made</a>.
+The banner, the game and the 3D model use real CDC numbers from <a href="https://github.com/shivani-sreejith-work/curavista">Curavista</a>. <a href="make">How this page is made</a>
 
 </div>
